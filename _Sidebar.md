@@ -1,1 +1,1 @@
-[KWARE BLOG](http://k-ware.github.io/)
+[KWARE DEV TEAM BLOG](http://k-ware.github.io/)
